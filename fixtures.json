@@ -1,13 +1,13 @@
 {
   "club": "Greystones RFC",
   "highlight": "Greystones",
-  "updatedAt": "2026-11-29T14:55:49.921Z",
+  "updatedAt": "2026-11-30T21:48:06.926Z",
   "teams": {
     "kb": {
       "name": "Killer Bees",
       "competition": "Leinster School Youth Boys U14 Grading Grp4",
       "leagueUrl": "https://leinsterrugby.sportlomo.com/league/220427/?user_id=8037",
-      "asOf": "29 Nov 2026",
+      "asOf": "30 Nov 2026",
       "fixtures": [
         {"date": "2026-10-11", "time": "11:00", "home": "Lansdowne FC", "away": "Coolmine", "score": "40-21", "venue": "Lansdowne", "note": ""},
         {"date": "2026-10-11", "time": "12:00", "home": "Greystones RFC", "away": "Monkstown FC", "score": "", "venue": "Greystones", "note": "Conceded by Monkstown FC"},
@@ -29,15 +29,15 @@
         {"date": "2026-11-22", "time": "12:00", "home": "North Meath", "away": "Skerries RFC", "score": "14-40", "venue": "North Meath", "note": ""},
         {"date": "2026-11-27", "time": "", "home": "St. Mary’s College RFC", "away": "Monkstown FC", "score": "", "venue": "St Marys", "note": "Conceded by Monkstown FC"},
         {"date": "2026-11-29", "time": "11:00", "home": "Lansdowne FC", "away": "North Meath", "score": "29-14", "venue": "Lansdowne", "note": ""},
-        {"date": "2026-11-29", "time": "12:00", "home": "Greystones RFC", "away": "Coolmine", "score": "", "venue": "Greystones", "note": ""}
+        {"date": "2026-11-29", "time": "12:00", "home": "Greystones RFC", "away": "Coolmine", "score": "19-36", "venue": "Greystones", "note": ""}
       ],
       "table": [
         {"team": "Lansdowne FC", "p": 6, "w": 5, "d": 0, "l": 1, "pts": 21},
         {"team": "St. Mary’s College RFC", "p": 6, "w": 5, "d": 0, "l": 1, "pts": 20},
         {"team": "Skerries RFC", "p": 6, "w": 4, "d": 0, "l": 2, "pts": 16},
+        {"team": "Coolmine", "p": 6, "w": 3, "d": 0, "l": 3, "pts": 12},
         {"team": "North Meath", "p": 6, "w": 3, "d": 0, "l": 3, "pts": 12},
-        {"team": "Coolmine", "p": 5, "w": 2, "d": 0, "l": 3, "pts": 8},
-        {"team": "Greystones RFC", "p": 5, "w": 1, "d": 0, "l": 4, "pts": 4},
+        {"team": "Greystones RFC", "p": 6, "w": 1, "d": 0, "l": 5, "pts": 4},
         {"team": "Monkstown FC", "p": 6, "w": 0, "d": 0, "l": 6, "pts": 0}
       ]
     },
@@ -45,7 +45,7 @@
       "name": "The Avengers",
       "competition": "Leinster School Youth Boys U14 Grading Grp2",
       "leagueUrl": "https://leinsterrugby.sportlomo.com/league/220425/?user_id=8037",
-      "asOf": "25 Nov 2026",
+      "asOf": "30 Nov 2026",
       "fixtures": [
         {"date": "2026-10-11", "time": "11:00", "home": "Westmanstown", "away": "Newbridge", "score": "29-42", "venue": "Westmanstown", "note": ""},
         {"date": "2026-10-11", "time": "12:00", "home": "Malahide RFC", "away": "Stillorgan-Rathfarnham", "score": "", "venue": "Malahide", "note": "Conceded by Stillorgan-Rathfarnham"},
@@ -66,24 +66,25 @@
         {"date": "2026-11-15", "time": "12:00", "home": "Newbridge", "away": "Birr", "score": "30-0", "venue": "Newbridge", "note": ""},
         {"date": "2026-11-20", "time": "", "home": "Greystones RFC", "away": "Newbridge", "score": "19-10", "venue": "Greystones", "note": ""},
         {"date": "2026-11-22", "time": "10:30", "home": "Malahide RFC", "away": "Westmanstown", "score": "12-29", "venue": "Malahide", "note": ""},
-        {"date": "2026-11-22", "time": "12:15", "home": "De La Salle Palmerston", "away": "Blackrock College RFC", "score": "", "venue": "DLSP", "note": ""},
+        {"date": "2026-11-22", "time": "12:15", "home": "De La Salle Palmerston", "away": "Blackrock College RFC", "score": "27-48", "venue": "DLSP", "note": ""},
         {"date": "2026-11-22", "time": "12:30", "home": "Stillorgan-Rathfarnham", "away": "Birr", "score": "29-34", "venue": "Heavey Technology Park", "note": ""},
-        {"date": "2026-11-27", "time": "", "home": "De La Salle Palmerston", "away": "Westmanstown", "score": "", "venue": "DLSP", "note": ""},
-        {"date": "2026-11-29", "time": "11:00", "home": "Stillorgan-Rathfarnham", "away": "Greystones RFC", "score": "", "venue": "Monkstown", "note": "Park Avenue"},
-        {"date": "2026-11-29", "time": "11:30", "home": "Blackrock College RFC", "away": "Birr", "score": "", "venue": "Blackrock", "note": "Willow Park 4G"},
-        {"date": "2026-11-29", "time": "12:00", "home": "Malahide RFC", "away": "Newbridge", "score": "", "venue": "Malahide", "note": ""},
+        {"date": "2026-11-27", "time": "", "home": "De La Salle Palmerston", "away": "Westmanstown", "score": "15-20", "venue": "DLSP", "note": ""},
+        {"date": "2026-11-29", "time": "11:00", "home": "Stillorgan-Rathfarnham", "away": "Greystones RFC", "score": "24-54", "venue": "Monkstown", "note": "Park Avenue"},
+        {"date": "2026-11-29", "time": "11:30", "home": "Blackrock College RFC", "away": "Birr", "score": "30-0", "venue": "Blackrock", "note": "Willow Park 4G"},
+        {"date": "2026-11-29", "time": "12:00", "home": "Malahide RFC", "away": "Newbridge", "score": "0-30", "venue": "Malahide", "note": ""},
         {"date": "2026-12-04", "time": "", "home": "Birr", "away": "Malahide RFC", "score": "", "venue": "Birr", "note": ""},
-        {"date": "2026-12-04", "time": "", "home": "Stillorgan-Rathfarnham", "away": "De La Salle Palmerston", "score": "", "venue": "TBC", "note": ""}
+        {"date": "2026-12-04", "time": "", "home": "Stillorgan-Rathfarnham", "away": "De La Salle Palmerston", "score": "", "venue": "Heavey Technology Park", "note": ""},
+        {"date": "2026-12-13", "time": "12:15", "home": "De La Salle Palmerston", "away": "Newbridge", "score": "", "venue": "DLSP", "note": ""}
       ],
       "table": [
-        {"team": "Greystones RFC", "p": 6, "w": 6, "d": 0, "l": 0, "pts": 24},
-        {"team": "Newbridge", "p": 5, "w": 4, "d": 0, "l": 1, "pts": 16},
-        {"team": "Westmanstown", "p": 6, "w": 4, "d": 0, "l": 2, "pts": 16},
-        {"team": "De La Salle Palmerston", "p": 3, "w": 2, "d": 0, "l": 1, "pts": 8},
-        {"team": "Stillorgan-Rathfarnham", "p": 5, "w": 1, "d": 0, "l": 4, "pts": 5},
-        {"team": "Blackrock College RFC", "p": 5, "w": 1, "d": 0, "l": 4, "pts": 4},
-        {"team": "Malahide RFC", "p": 5, "w": 1, "d": 0, "l": 4, "pts": 4},
-        {"team": "Birr", "p": 5, "w": 1, "d": 0, "l": 4, "pts": 4}
+        {"team": "Greystones RFC", "p": 7, "w": 7, "d": 0, "l": 0, "pts": 28},
+        {"team": "Newbridge", "p": 6, "w": 5, "d": 0, "l": 1, "pts": 20},
+        {"team": "Westmanstown", "p": 7, "w": 5, "d": 0, "l": 2, "pts": 20},
+        {"team": "Blackrock College RFC", "p": 7, "w": 3, "d": 0, "l": 4, "pts": 12},
+        {"team": "De La Salle Palmerston", "p": 5, "w": 2, "d": 0, "l": 3, "pts": 9},
+        {"team": "Stillorgan-Rathfarnham", "p": 6, "w": 1, "d": 0, "l": 5, "pts": 5},
+        {"team": "Birr", "p": 6, "w": 1, "d": 0, "l": 5, "pts": 4},
+        {"team": "Malahide RFC", "p": 6, "w": 1, "d": 0, "l": 5, "pts": 4}
       ]
     }
   }
